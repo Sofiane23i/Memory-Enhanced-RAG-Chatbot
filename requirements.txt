@@ -1,0 +1,32 @@
+# Memory-Enhanced RAG Chatbot Dependencies
+# Compatible with Python 3.8
+
+# LangChain Core
+langchain
+langchain-community
+langchain-core
+langchain-text-splitters
+langchain-huggingface
+
+# Groq Integration
+langchain-groq
+groq
+
+# Vector Store
+faiss-cpu
+
+# PDF Processing
+pymupdf
+
+# Embeddings (pinned for Python 3.8 compatibility)
+sentence-transformers==2.7.0
+huggingface-hub==0.23.0
+tokenizers==0.19.1
+transformers==4.41.2
+
+# Environment Variables
+python-dotenv
+
+# Jupyter Widgets (for notebook UI - optional)
+ipywidgets
+ipython
